@@ -1,0 +1,1 @@
+Thanks for being here. You can follow me on [Github](https://github.com/R4meau), [Twitter](https://twitter.com/R4meau) and even add me on [LinkedIn](https://www.linkedin.com/in/r4meau?trk=hp-identity-photo).
