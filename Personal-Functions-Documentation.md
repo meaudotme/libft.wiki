@@ -14,6 +14,11 @@ This wiki is here to document all my personal functions. If you actually want do
 * [ft_strjoinch](#ft_strjoinch)
 * [ft_strnchr](#ft_strnchr)
 * [ft_copyuntil](#ft_copyuntil)
+* [ft_strstartswith](#ft_strstartswith)
+* [ft_intlen](#ft_intlen)
+* [ft_strendswith](#ft_strendswith)
+* [ft_pathjoin](#ft_pathjoin)
+* [ft_lstaddback](#ft_lstaddback)
 
 ## ft_capitalize
 
@@ -94,3 +99,43 @@ Locates the first occurrence of a character in a string | The string on which to
 Description | Param. #1 | Param. #2 | Param. #3 | Return Value
 :-----------: | :-----------: | :-----------: | :-----------: | :-----------:
 Copies from one string to another one until it finds a specific character | The address of the destination string | The source string | The character to stop at | The position at which it found the character
+
+## ft_strstartswith
+
+`int  ft_strstartswith(char *s1, char *s2)`
+
+Description | Param. #1 | Param. #2 | Return Value
+:-----------: | :-----------: | :-----------: | :-----------:
+Checks if `s1` starts with `s2` | The string to search in | The string to search for | 1 if `s1` starts with `s2`, 0 if not
+
+## ft_intlen
+
+`int  ft_intlen(int num)`
+
+Description | Param. #1 | Return Value
+:-----------: | :-----------: | :-----------:
+Calculates the length `num` | The target integer | An integer between 1 and 10 (Maximum possible length of an int)
+
+## ft_strendswith
+
+`int  ft_strendswith(char *s1, char *s2)`
+
+Description | Param. #1 | Param. #2 | Return Value
+:-----------: | :-----------: | :-----------: | :-----------:
+Checks if `s1` ends with `s2` | The string to search in | The string to search for | 1 if `s1` ends with `s2`, 0 if not
+
+## ft_pathjoin
+
+`char  *ft_pathjoin(char *p1, char *p2)`
+
+Description | Param. #1 | Param. #2 | Return Value
+:-----------: | :-----------: | :-----------: | :-----------:
+Appends the path `s2` to the path `s1` by making sure `s1` didn't already have a '/' at the end | The path to append to | The path to append | The resulting path from joining `s2` to `s1`
+
+## ft_lstaddback
+
+`void  ft_lstaddback(t_list **alst, t_list *new)`
+
+Description | Param. #1 | Param. #2 | Return Value
+:-----------: | :-----------: | :-----------: | :-----------:
+Adds the list `new` at the end of the list `alst` | The address of the list to add to | The list to add | N/A
