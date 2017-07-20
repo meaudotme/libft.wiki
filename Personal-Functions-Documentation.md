@@ -210,7 +210,7 @@ Frees an array of strings or 2d array | The 2d array to free | N/A
 
 Description | Param. #1 | Param. #2  | Param. #3 | Return Value
 :-----------: | :-----------: | :-----------: | :-----------: | :-----------:
-Joins two strings together and frees the first passed string, also frees the second one depending on `free_both` | The first string to join | The second string to join | A boolean to know if we should free both of the or only one | The resulting string or NULL on error.
+Joins two strings together and frees the first passed string, also frees the second one depending on `free_both` | The first string to join | The second string to join | A boolean to know if we should free both of the strings or only one | The resulting string or NULL on error.
 
 ## ft_strjoinchcl
 
