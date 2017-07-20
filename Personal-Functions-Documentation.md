@@ -20,9 +20,17 @@ This wiki is here to document all my personal functions. If you actually want do
 * [ft_pathjoin](#ft_pathjoin)
 * [ft_lstaddback](#ft_lstaddback)
 * [get_next_line](#get_next_line)
-* [get_next_line](#get_next_line)
-* [get_next_line](#get_next_line)
-* [get_next_line](#get_next_line)
+* [ft_putnstr](#ft_putnstr)
+* [ft_strreplace](#ft_strreplace)
+* [ft_isemptystr](#ft_isemptystr)
+* [ft_strsplitall](#ft_strsplitall)
+* [ft_countwordsall](#ft_countwordsall)
+* [ft_freestrarr](#ft_freestrarr)
+* [ft_strjoincl](#ft_strjoincl)
+* [ft_strjoinchcl](#ft_strjoinchcl)
+* [ft_count2darray](#ft_count2darray)
+* [ft_strarrmax](#ft_strarrmax)
+* [ft_get_parent_path](#ft_get_parent_path)
 
 ## ft_capitalize
 
@@ -154,7 +162,7 @@ Reads the file descriptor of a file line by line until the end of file | The fil
 
 ## ft_putnstr
 
-`void    ft_putnstr(char *str, int n)`
+`void  ft_putnstr(char *str, int n)`
 
 Description | Param. #1 | Param. #2 | Return Value
 :-----------: | :-----------: | :-----------: | :-----------:
@@ -162,7 +170,7 @@ Prints a string on the screen up until `n` characters | The string to print | Th
 
 ## ft_strreplace
 
-`char    *ft_strreplace(char *str, char *term, char *replace_by)`
+`char  *ft_strreplace(char *str, char *term, char *replace_by)`
 
 Description | Param. #1 | Param. #2 | Param. #3 | Return Value
 :-----------: | :-----------: | :-----------: | :-----------: | :-----------:
@@ -170,7 +178,7 @@ Replaces a sub string from a string by another string | The string to work on | 
 
 ## ft_isemptystr
 
-`int     ft_isemptystr(char *str, int consider_space)`
+`int  ft_isemptystr(char *str, int consider_space)`
 
 Description | Param. #1 | Param. #2 | Return Value
 :-----------: | :-----------: | :-----------: | :-----------:
@@ -178,19 +186,19 @@ Checks whether a string is empty or not | The string to work on | A boolean to k
 
 ## ft_strsplitall
 
-`char            **ft_strsplitall(char const *s)`
+`char  **ft_strsplitall(char const *s)`
 
 Same as ft_strsplit but splits by most space characters: ' ', \t, \r, \f.
 
 ## ft_countwordsall
 
-`int                 ft_countwordsall(char const *str);`
+`int  ft_countwordsall(char const *str);`
 
 Same as ft_countwords but uses most space characters as delimiters: ' ', \t, \r, \f.
 
 ## ft_freestrarr
 
-`void    ft_freestrarr(char **arr)`
+`void  ft_freestrarr(char **arr)`
 
 Description | Param. #1 | Return Value
 :-----------: | :-----------: | :-----------:
@@ -198,7 +206,7 @@ Frees an array of strings or 2d array | The 2d array to free | N/A
 
 ## ft_strjoincl
 
-`char    *ft_strjoincl(char *s1, char *s2, int free_both) `
+`char  *ft_strjoincl(char *s1, char *s2, int free_both) `
 
 Description | Param. #1 | Param. #2  | Param. #3 | Return Value
 :-----------: | :-----------: | :-----------: | :-----------: | :-----------:
@@ -206,7 +214,7 @@ Joins two strings together and frees the first passed string, also frees the sec
 
 ## ft_strjoinchcl
 
-`char    *ft_strjoinchcl(char *s1, char c)`
+`char  *ft_strjoinchcl(char *s1, char c)`
 
 Description | Param. #1 | Param. #2 | Return Value
 :-----------: | :-----------: | :-----------: | :-----------:
@@ -214,7 +222,7 @@ Joins a string and a character together and frees the string | The string to joi
 
 ## ft_count2darray
 
-`int     ft_count2darray(char **arr)`
+`int  ft_count2darray(char **arr)`
 
 Description | Param. #1 | Return Value
 :-----------: | :-----------: | :-----------:
@@ -222,7 +230,7 @@ Counts the elements of a 2d array | The 2d array to iterate on | The total amoun
 
 ## ft_strarrmax
 
-`int     ft_strarrmax(char **arr)`
+`int  ft_strarrmax(char **arr)`
 
 Description | Param. #1 | Return Value
 :-----------: | :-----------: | :-----------:
@@ -231,7 +239,7 @@ Finds the length of the longest element of a 2d array | The 2d array to iterate 
 
 ## ft_get_parent_path
 
-`char    *ft_get_parent_path(char *path)`
+`char  *ft_get_parent_path(char *path)`
 
 Description | Param. #1 | Return Value
 :-----------: | :-----------: | :-----------:
